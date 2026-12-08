@@ -1,0 +1,1 @@
+Write a one-shot TypeScript prompt formula in at most 1000 characters: a reusable prompt that makes an AI build a complete, strict, tested TypeScript app in a single pass.
